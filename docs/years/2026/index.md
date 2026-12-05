@@ -10,11 +10,7 @@ Hosted by Professor [De Liu](https://de4liu.github.io/home/).
 
 Monday, December 14, 2026, from 9:55 to 11:35 a.m., in Hanson Hall 2-245 at the Carlson School of Management.
 
-Three undergraduate teams present at stations. Guests hear a short pitch and ask questions about the business problem, the AI workflow, and where people stay in control.
-
-## The course
-
-IDSC 4590, Agentic AI for Business Applications, is an undergraduate course at the Carlson School of Management. Students learn what AI can and cannot do, how to turn a business problem into an AI workflow, and how organizations keep people in control. The Showcase is the course capstone, where teams present those ideas to industry guests.
+Undergraduate teams present at stations. Guests hear a short pitch and ask questions about the business problem, the AI workflow, and where people stay in control.
 
 ## Judges
 
