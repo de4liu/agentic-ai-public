@@ -1,0 +1,11 @@
+:root > * {
+  --md-primary-fg-color: #7A0019;
+  --md-primary-fg-color--light: #9A3350;
+  --md-primary-fg-color--dark: #5C0013;
+  --md-accent-fg-color: #7A0019;
+}
+
+.md-typeset img.banner {
+  width: 100%;
+  height: auto;
+}
