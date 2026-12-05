@@ -1,7 +1,6 @@
 [project]
 site_name = "Minnesota Carlson Student AI Innovation Showcase"
 site_url = "https://de4liu.github.io/agentic-ai-public/"
-repo_url = "https://github.com/de4liu/agentic-ai-public"
 copyright = """&copy; 2026 <a href="https://github.com/de4liu" target="_blank" rel="noopener">De Liu</a>"""
 extra_css = ["stylesheets/extra.css"]
 nav = [
