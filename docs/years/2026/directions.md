@@ -24,7 +24,7 @@ Take Washington Avenue toward the West Bank; it becomes Cedar Avenue at the bend
 
 ## From the ramp to the room
 
-The whole walk is indoors and takes about five minutes. The building doors are U Card access; please arrive between 9:35 and 9:55 a.m., when a team member will be posted at the Level 3 skyway door to let guests in.
+The whole walk is indoors and takes about five minutes. The building doors are U Card access; a team member will be posted at the Level 3 skyway door to let guests in.
 
 ## Floor maps
 
