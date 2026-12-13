@@ -38,40 +38,36 @@ Floor plans: University of Minnesota / Minnesota Carlson.
 
 ## Photo walk
 
-**1. In the ramp, take the elevator to Level 3.**
-
-![Elevators in the 19th Avenue Ramp](assets/directions/01-ramp-elevators.jpg)
-
-**2. On Level 3, look for the doors marked "To Carlson School of Management."**
+**1. In the ramp, take the elevator or stairs to Level 3 and look for the doors marked "To Carlson School of Management."**
 
 The doors are U-card access, so a team member will be posted here to let you in.
 
-![Level 3 skyway doors in the 19th Avenue Ramp](assets/directions/02-level3-door.jpg)
+![Level 3 doors to the Carlson School of Management in the 19th Avenue Ramp](assets/directions/01-level3-door.jpg)
 
-**3. Follow the skyway into the Carlson School.**
+**2. Follow the skyway into the Carlson School.**
 
 ![Skyway between the 19th Avenue Ramp and the Carlson School](assets/directions/03-skyway.jpg)
 
-**4. You arrive at the Marilyn C. Nelson Hall lobby.**
+**3. You arrive at the Marilyn C. Nelson Hall lobby.**
 
 ![Marilyn C. Nelson Hall lobby](assets/directions/04-nelson-hall.jpg)
 
-**5. Follow the atrium corridor and signs for the Gopher Way and Hanson Hall.**
+**4. Follow the atrium corridor and signs for the Gopher Way and Hanson Hall.**
 
 ![Atrium corridor in the Carlson School](assets/directions/05-atrium-corridor.jpg)
 
-**6. Cross the connector into Herbert M. Hanson Jr. Hall.**
+**5. Cross the connector into Herbert M. Hanson Jr. Hall.**
 
 ![Connector into Hanson Hall](assets/directions/06-hanson-connector.jpg)
 
-**7. Continue down the second-floor corridor, past the Carlson banners and the U.S. Bank Recruiter Lounge.**
+**6. Continue down the second-floor corridor, past the Carlson banners and the U.S. Bank Recruiter Lounge.**
 
 ![Second-floor corridor in Hanson Hall](assets/directions/07-hanson-corridor.jpg)
 
-**8. Turn down the end corridor.**
+**7. Turn down the end corridor.**
 
 ![Corridor to room 2-245](assets/directions/08-room-corridor.jpg)
 
-**9. Room 2-245 is on your left. You have arrived.**
+**8. Room 2-245 is on your left. You have arrived.**
 
 ![Door of room 2-245, the EisnerAmper Seminar Room](assets/directions/09-room-2245.jpg)
