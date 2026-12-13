@@ -5,17 +5,26 @@ Venue, parking, and a photo walk from the 19th Avenue Ramp to the showcase room.
 ## The event
 
 Monday, December 14, 2026, 9:55 to 11:35 a.m.
-Hanson Hall 2-245, Carlson School of Management, University of Minnesota (West Bank).
+[Hanson Hall](https://campusmaps.umn.edu/herbert-m-hanson-jr-hall) 2-245 (second floor), Carlson School of Management, 1925 4th Street South, Minneapolis, MN 55455 (West Bank campus).
 
 ## Parking
 
 - Park in the **19th Avenue Ramp**, [300 19th Ave S, Minneapolis, MN 55455](https://maps.google.com/?q=19th+Avenue+Ramp+300+19th+Ave+S+Minneapolis).
 - Take the elevator or stairs to **Level 3** for the skyway to the Carlson School.
+- The **21st Avenue Ramp** (400 21st Ave S) is about a block away.
 - A parking voucher will be available at check-in.
+
+## Transit
+
+Take the Green Line to the U of M West Bank Station, walk south on 19th Avenue to 4th Street, and turn left; Hanson Hall is about half a block ahead on your left.
+
+## Driving
+
+Take Washington Avenue toward the West Bank; it becomes Cedar Avenue at the bend in the road. Turn on Third Street South; the 19th Avenue Ramp entrance is on your right. (From the east, take 94 West to the Cedar Avenue exit.)
 
 ## From the ramp to the room
 
-The whole walk is indoors and takes about five minutes. A team member will be at the Level 3 skyway door to let guests in.
+The whole walk is indoors and takes about five minutes. The building doors are U Card access; please arrive between 9:35 and 9:55 a.m., when a team member will be posted at the Level 3 skyway door to let guests in.
 
 ## Floor maps
 
