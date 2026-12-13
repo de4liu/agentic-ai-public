@@ -51,3 +51,9 @@ Senior Solution Architect, Amazon Web Services
 Vice President of Enterprise Engagement, Kipsu
 
 [LinkedIn](https://www.linkedin.com/in/justinporter/)
+
+### John Stavig
+
+Managing Director, Gary S. Holmes Center for Entrepreneurship, Carlson School
+
+[LinkedIn](https://www.linkedin.com/in/jstavig/)
