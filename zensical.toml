@@ -4,9 +4,8 @@ site_url = "https://de4liu.github.io/agentic-ai-public/"
 copyright = """&copy; 2026 <a href="https://github.com/de4liu" target="_blank" rel="noopener">De Liu</a>"""
 extra_css = ["stylesheets/extra.css"]
 nav = [
-  { Home = "index.md" },
-  { "Fall 2026" = "years/2026/index.md" },
-  { Directions = "years/2026/directions.md" },
+  { Overview = "years/2026/index.md" },
+  { "Venue & Directions" = "years/2026/directions.md" },
   { Archive = "years/index.md" },
 ]
 
